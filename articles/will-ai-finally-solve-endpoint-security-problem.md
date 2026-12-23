@@ -1,3 +1,5 @@
+(Disclaimer: personal views not associated with NVIDIA)
+
 TL;DR: AI/ML tools today have demonstrated increasing capabilities in discovering and patching endpoint security vulnerabilities automatically, but no, they <u><em>won't</em></u> enable endpoint security solutions to defeat (remote) attackers in the foreseeable future, or even raise the bar meaningfully, until all software components that general-purpose user applications rely on (e.g., administrative system management applications, operating system (OS) kernels, third-party device drivers), collectively known as the software trusted computing base (TCB), are formally verified or at least formally verifiable.
 
 <p align="center">
