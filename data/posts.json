@@ -1,5 +1,13 @@
 [
   {
+    "slug": "will-ai-finally-solve-endpoint-security-problem.md",
+    "title": "Will AI Finally Solve the Endpoint Security Problem? No.",
+    "date": "2026-12-23",
+    "author": "Miao Yu", 
+    "summary": "AI/ML tools won't enable endpoint security solutions to defeat (remote) attackers in the foreseeable future, or even raise the bar meaningfully.",
+    "readingTime": "8 mins"
+  },
+  {
     "slug": "endpoint-security-is-not-replaceable",
     "title": "Endpoint Security is Not Replaceable",
     "date": "2026-11-03",
