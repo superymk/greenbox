@@ -25,6 +25,7 @@ How could the endpoint security industry solve this issue? Defenders have to cre
 </p>
 
 [1] Elizabeth Howcroft, A.J. Vicens, "Binance hackers used fake job interview in $6.3 billion attack". https://www.reuters.com/world/binance-says-hackers-used-fake-job-interview-compromise-computer-before-63-2026-11-03/
+
 [2] Thomas Claburn, "AI-authored code contains worse bugs than software crafted by humans". https://www.theregister.com/software/2025/12/17/ai-authored-code-needs-more-attention-contains-worse-bugs/2576263
 
 
